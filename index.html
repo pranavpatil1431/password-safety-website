@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Safety Checker & Cybercrime Reporting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PassGuard</h1>
+        <p>Password Safety + Cybercrime Reporting</p>
+    </header>
+
+    <main>
+        <!-- Password Checker -->
+        <section class="card">
+            <h2>Password Safety Checker</h2>
+            <input type="password" id="password" placeholder="Enter password">
+            <button onclick="togglePassword()">Show/Hide</button>
+            <div id="strength-bar"></div>
+            <p id="score"></p>
+            <ul id="suggestions"></ul>
+        </section>
+
+        <!-- Cybercrime Reporting Form -->
+        <section class="card">
+            <h2>Cybercrime Reporting</h2>
+            <form id="reportForm">
+                <input type="text" id="name" placeholder="Your name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <select id="type">
+                    <option value="phishing">Phishing</option>
+                    <option value="fraud">Financial fraud</option>
+                    <option value="harassment">Harassment</option>
+                    <option value="ddos">DDoS / Attack</option>
+                    <option value="other">Other</option>
+                </select>
+                <textarea id="desc" placeholder="Description" required></textarea>
+                <input type="file" id="file">
+                <button type="submit">Submit Report</button>
+            </form>
+            <pre id="preview"></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 PassGuard — Frontend Simulation Only</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
